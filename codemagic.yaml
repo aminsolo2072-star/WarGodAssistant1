@@ -8,7 +8,7 @@ workflows:
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.example.WarGodAssistant
+        bundle_identifier: com.aminsolo2072star.wargodassistant
       vars:
         XCODE_PROJECT: "WarGodAssistant.xcodeproj"
         XCODE_SCHEME: "WarGodAssistant"
