@@ -11,7 +11,7 @@
  A10000000000000000000003 /* WeaponLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* WeaponLibraryView.swift */; };
  A10000000000000000000004 /* SensitivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* SensitivityView.swift */; };
  A10000000000000000000005 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* StatsView.swift */; };
- A10000000000000000000006 /* WarGodAssistantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* WarGodAssistantApp.swift */; };
+ A10000000000000000000006 /* TacticalCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* TacticalCompanionApp.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -20,7 +20,7 @@
  B10000000000000000000003 /* WeaponLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeaponLibraryView.swift; sourceTree = "<group>"; };
  B10000000000000000000004 /* SensitivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensitivityView.swift; sourceTree = "<group>"; };
  B10000000000000000000005 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
- B10000000000000000000006 /* WarGodAssistantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarGodAssistantApp.swift; sourceTree = "<group>"; };
+ B10000000000000000000006 /* TacticalCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TacticalCompanionApp.swift; sourceTree = "<group>"; };
  B10000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
  C10000000000000000000001 /* WarGodAssistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WarGodAssistant.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -54,8 +54,8 @@
 /* Begin XCBuildConfiguration section */
  K10000000000000000000001 /* Debug project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Debug; };
  K10000000000000000000002 /* Release project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Release; };
- K10000000000000000000003 /* Debug target */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = WarGodAssistant/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.example.WarGodAssistant; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
- K10000000000000000000004 /* Release target */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = WarGodAssistant/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.example.WarGodAssistant; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; }; name = Release; };
+ K10000000000000000000003 /* Debug target */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = WarGodAssistant/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.aminsolo2072star.wargodassistant; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
+ K10000000000000000000004 /* Release target */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = WarGodAssistant/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.aminsolo2072star.wargodassistant; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; }; name = Release; };
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
