@@ -1,0 +1,67 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+
+/* Begin PBXBuildFile section */
+ A10000000000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* ContentView.swift */; };
+ A10000000000000000000002 /* TacticalMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* TacticalMapView.swift */; };
+ A10000000000000000000003 /* WeaponLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* WeaponLibraryView.swift */; };
+ A10000000000000000000004 /* SensitivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* SensitivityView.swift */; };
+ A10000000000000000000005 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* StatsView.swift */; };
+ A10000000000000000000006 /* WarGodAssistantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* WarGodAssistantApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+ B10000000000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+ B10000000000000000000002 /* TacticalMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TacticalMapView.swift; sourceTree = "<group>"; };
+ B10000000000000000000003 /* WeaponLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeaponLibraryView.swift; sourceTree = "<group>"; };
+ B10000000000000000000004 /* SensitivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensitivityView.swift; sourceTree = "<group>"; };
+ B10000000000000000000005 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+ B10000000000000000000006 /* WarGodAssistantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarGodAssistantApp.swift; sourceTree = "<group>"; };
+ B10000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+ C10000000000000000000001 /* WarGodAssistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WarGodAssistant.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+ D10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+ E10000000000000000000001 = {isa = PBXGroup; children = (E10000000000000000000002 /* WarGodAssistant */, E10000000000000000000003 /* Products */, ); sourceTree = "<group>"; };
+ E10000000000000000000002 /* WarGodAssistant */ = {isa = PBXGroup; path = WarGodAssistant; sourceTree = "<group>"; children = (B10000000000000000000006, B10000000000000000000001, B10000000000000000000002, B10000000000000000000003, B10000000000000000000004, B10000000000000000000005, B10000000000000000000007, ); };
+ E10000000000000000000003 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (C10000000000000000000001, ); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+ F10000000000000000000001 /* WarGodAssistant */ = {isa = PBXNativeTarget; buildConfigurationList = G10000000000000000000002; buildPhases = (H10000000000000000000001, D10000000000000000000001, I10000000000000000000001, ); buildRules = (); dependencies = (); name = WarGodAssistant; productName = WarGodAssistant; productReference = C10000000000000000000001; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+ J10000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsIn parallel = 1; LastUpgradeCheck = 1600; }; buildConfigurationList = G10000000000000000000001; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, zh_CN, ); mainGroup = E10000000000000000000001; productRefGroup = E10000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (F10000000000000000000001, ); };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+ I10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+ H10000000000000000000001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+ K10000000000000000000001 /* Debug project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+ K10000000000000000000002 /* Release project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Release; };
+ K10000000000000000000003 /* Debug target */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = WarGodAssistant/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.example.WarGodAssistant; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
+ K10000000000000000000004 /* Release target */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = WarGodAssistant/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.example.WarGodAssistant; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_STYLE = Automatic; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+ G10000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (K10000000000000000000001, K10000000000000000000002, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ G10000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (K10000000000000000000003, K10000000000000000000004, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+ };
+ rootObject = J10000000000000000000001;
+}
